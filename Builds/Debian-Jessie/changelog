@@ -1,10 +1,9 @@
-### Changes in this version (8.1.3) since 8.1.2
-
-#### Bugfixes:
- - [%as:]: fixed cleanup_start reference errors if post processing stops early
+### Changes in this version (8.1.4) since 8.1.3
 
 #### Miscellaneous:
  - [%as:]: update last modified
- - [%as:]: updated workflows to conda python 3.9
- - [%as:]: bumped to v8.1.3
+ - [%as:]: also updated push workflow
+ - [%as:]: updated workflows to use main branch of digilib
+ - [%as:]: bumped to version 8.1.4
+ - [%as:]: updated templates to use dipole.vector instead of dipole.vector_coords
  - [%as:]: update last modified
